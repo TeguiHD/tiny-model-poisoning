@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+type: software
+title: How many documents does it take to poison a tiny language model?
+date-released: 2026-12-24
+license: MIT
+url: https://devnico.cl/en/poisoning
+authors:
+  - given-names: Nicoholas
+    family-names: Lopetegui
